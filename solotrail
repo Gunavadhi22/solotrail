@@ -1,0 +1,29 @@
+package Day3;
+import java.util.Scanner;
+public class Solotrail {
+
+
+	    public static void main(String[] args) {
+	        Scanner sc = new Scanner(System.in);
+
+	        int x = sc.nextInt();       
+	        int y = sc.nextInt();       
+	        double s = sc.nextDouble(); 
+	        double r = sc.nextDouble(); 
+	        double l = sc.nextDouble(); 
+
+	       
+	        if (s > r && (2 * s) < r) {
+	            System.out.println("Invalid Input");
+	            return;
+	        }
+
+	        double totalComboCost = (x * s) + (y * r);
+
+	        if (l < totalComboCost) {
+	            System.out.println("Monthly Pass");
+	        } else {
+	            System.out.println("Solo Trail + Roundabout Ride");
+	        }
+	    }
+	}
